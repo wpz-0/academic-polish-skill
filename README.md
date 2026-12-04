@@ -3,6 +3,8 @@
 一个可被 Agent 调用的 Skill：对中英学术文本做**最小编辑**润色，产出「润色后全文 + 逐句 原文/改文/类型/理由 + 冻结术语表 + 守恒检查报告」。
 解决的具体问题：基础 Agent 润色时整段重写、限定词被改掉（may→will、相关→因果）、术语漂移、数值与引用被动、改了哪里说不清。
 
+公开仓库：https://github.com/wpz-0/academic-polish-skill（MIT License；含 SKILL.md、references、scripts、evaluation 评分表与测试文本）
+
 ## 适用 / 不适用
 
 - **适用**：期刊论文、学位论文、基金申请书、英文摘要、审稿回复、中译英稿的润色、校对、术语统一、按文体调整。
