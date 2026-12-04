@@ -1,0 +1,136 @@
+{
+  "tool": "polish_check.py",
+  "version": "1.1",
+  "verdict": "pass",
+  "summary": {
+    "hard_violations": 0,
+    "warnings": 0,
+    "contract_fields": [
+      "case_id",
+      "register",
+      "language",
+      "status",
+      "status_reason",
+      "polished_text",
+      "edits",
+      "terminology",
+      "hedge_changes",
+      "uncertainties"
+    ],
+    "source": "case.json:text",
+    "sentences_total": 13,
+    "edits_total": 10,
+    "changed": 4,
+    "no_change": 6,
+    "sentences_covered": 13,
+    "sentences_auto_verified_unchanged": 1,
+    "terms_total": 1
+  },
+  "hard_violations": [],
+  "warnings": [],
+  "counts_by_check": {},
+  "verification": {
+    "tool": "polish_check.py",
+    "version": "1.1",
+    "verdict": "pass",
+    "summary": "守恒门 通过：12 项检查通过 / 0 项失败；硬违规 0，警告 0",
+    "checks": [
+      {
+        "name": "contract",
+        "description": "契约完整性：case_id 与 output_contract 字段齐全、非 null、status 合法",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "coverage",
+        "description": "逐句覆盖：原文每个句子都有 edits 记录（含 no-change）",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "traceability",
+        "description": "可溯源：original 逐字来自原文，revised 出现在润色稿",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "numbers_units",
+        "description": "数值与单位多重集一致",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "citations_pointers",
+        "description": "引用编号与图表/章节指向一致（中英写法等价）",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "formulas",
+        "description": "公式原样保留",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "hedge_strength",
+        "description": "限定强度守恒：无升级/降级/移除，变化须记入 hedge_changes",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "causal_direction",
+        "description": "相关不改成因果",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "negation",
+        "description": "否定范围不变",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "terminology",
+        "description": "术语表 variants 不再残留",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "edit_type",
+        "description": "修改类型与 reason 一致",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "source",
+        "description": "原文可用",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      }
+    ],
+    "hard_violations": [],
+    "warnings": [],
+    "coverage": {
+      "sentences_total": 13,
+      "sentences_covered": 13,
+      "edits_total": 10,
+      "changed": 4,
+      "no_change": 6,
+      "source": "case.json:text"
+    },
+    "report": "check_report.json"
+  },
+  "result_path": "/app/output/result.json"
+}

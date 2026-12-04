@@ -1,0 +1,16 @@
+{
+ "steps": [
+  "Skill 自检开始 (academic-language-polish)",
+  "文件盘点: 22 个资源文件齐全，均为 UTF-8，合计 140.1 KB",
+  "SKILL.md frontmatter 校验: name/description 齐全",
+  "selftest（内置示例）: PASS",
+  "  [A 违规样例] build=0 check=1 命中: ['causal_drift', 'coverage_gap', 'hedge_upgrade', 'original_not_in_source', 'protected_citation', 'protected_number', 'revised_not_in_polished', 'term_inconsistent']",
+  "  [B 干净样例] build=0 check=0 警告=0 硬违规=0",
+  "  [C 中译英干净稿] build=0 check=0 警告=0 硬违规=0",
+  "  [D 中译英违规稿] build=0 check=1 命中: ['hedge_upgrade', 'protected_number', 'protected_pointer']",
+  "  [E edits-only 回填] build=0 check=0 警告=1 硬违规=0 | status=success verdict=pass",
+  "  [F edits-only 中译英回填] check=0 硬违规=0 | status=success",
+  "已写入 results/skill_manifest.json"
+ ],
+ "passed": true
+}

@@ -1,0 +1,37 @@
+{
+  "skill": "academic-polish",
+  "challenge_id": "product-arena-02-7051d92d",
+  "entry": "SKILL.md",
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "references/edit-types.md",
+    "references/hedge-lexicon.md",
+    "references/register-guide.md",
+    "references/terminology-guide.md",
+    "references/zh-en-style.md",
+    "examples/polish-examples.md",
+    "scripts/build_result.py",
+    "scripts/polish_check.py",
+    "scripts/hedge_lexicon.json",
+    "scripts/selftest.py",
+    "requirements.txt",
+    "evaluation/scoring-sheet.md",
+    "evaluation/test-texts/README.md",
+    "evaluation/test-texts/en-abstract-with-errors.example.txt",
+    "evaluation/test-texts/en-abstract-with-errors.key.md",
+    "evaluation/test-texts/zh-abstract-for-translation.example.txt",
+    "evaluation/test-texts/zh-grant-for-translation.example.txt",
+    "evaluation/base-vs-skill-demo/README.md",
+    "evaluation/base-vs-skill-demo/check_report_base.example.json",
+    "evaluation/base-vs-skill-demo/check_report_skill.example.json"
+  ],
+  "total_bytes": 143447,
+  "dependencies": "Python 3.8+ 标准库（requirements.txt 为空）",
+  "runtime_layout": {
+    "input": "/input/case.json, /input/task.md",
+    "work": "/app/work/{meta.json, edits/*.json}（source.txt 与 polished/*.md 可选）",
+    "output": "/app/output/{result.json, check_report.json, polished_full.md, build_report.json}"
+  },
+  "selftest_passed": true
+}

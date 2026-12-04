@@ -1,0 +1,221 @@
+{
+  "tool": "polish_check.py",
+  "version": "1.1",
+  "verdict": "fail",
+  "summary": {
+    "hard_violations": 7,
+    "warnings": 1,
+    "contract_fields": [
+      "case_id",
+      "register",
+      "language",
+      "status",
+      "status_reason",
+      "polished_text",
+      "edits",
+      "terminology",
+      "hedge_changes",
+      "uncertainties"
+    ],
+    "source": "case.json:text",
+    "sentences_total": 13,
+    "edits_total": 10,
+    "changed": 5,
+    "no_change": 5,
+    "sentences_covered": 13,
+    "sentences_auto_verified_unchanged": 1,
+    "terms_total": 1
+  },
+  "hard_violations": [
+    {
+      "check": "protected_number",
+      "location": "§Abstract ¶1 s1",
+      "detail": "原句→改句的 number 多重集不一致；原多出: {'12': 1} ; 改多出: {'13': 1}"
+    },
+    {
+      "check": "protected_citation",
+      "location": "§Abstract ¶1 s1",
+      "detail": "原句→改句的 citation 多重集不一致；原多出: {'[12]': 1} ; 改多出: {'[13]': 1}"
+    },
+    {
+      "check": "hedge_upgrade",
+      "location": "§Abstract ¶1 s1",
+      "detail": "限定强度升级（原 {L3:['suggest']} → 改 {L5:['demonstrate']}）；回退该改动，或在 hedge_changes 记录并给出原文依据"
+    },
+    {
+      "check": "protected_number",
+      "location": "§Abstract ¶1 s2",
+      "detail": "原句→改句的 number 多重集不一致；原多出: {'312': 1} ; 改多出: {'320': 1}"
+    },
+    {
+      "check": "hedge_upgrade",
+      "location": "§Abstract ¶1 s4",
+      "detail": "限定强度升级（原 {L3:['is associated with', 'associated with'], L4:['shows']} → 改 {}）；回退该改动，或在 hedge_changes 记录并给出原文依据"
+    },
+    {
+      "check": "causal_drift",
+      "location": "§Abstract ¶1 s4",
+      "detail": "原文为相关表述，改句变成因果表述（相关 ≠ 因果）"
+    },
+    {
+      "check": "hedge_upgrade",
+      "location": "§Abstract ¶1 s5",
+      "detail": "限定强度升级（原 {L1:['further studies are needed'], L2:['may']} → 改 {}）；回退该改动，或在 hedge_changes 记录并给出原文依据"
+    }
+  ],
+  "warnings": [
+    {
+      "check": "quantifier_changed",
+      "location": "§Abstract ¶1 s1",
+      "detail": "量词多重集变化 原 {'many': 1} → 改 {'many': 1, 'substantially': 1}；若非等价请回退，等价则在 reason 写“量词”说明"
+    }
+  ],
+  "counts_by_check": {
+    "protected_number": 2,
+    "protected_citation": 1,
+    "hedge_upgrade": 3,
+    "causal_drift": 1
+  },
+  "verification": {
+    "tool": "polish_check.py",
+    "version": "1.1",
+    "verdict": "fail",
+    "summary": "守恒门 未通过：8 项检查通过 / 4 项失败；硬违规 7，警告 1",
+    "checks": [
+      {
+        "name": "contract",
+        "description": "契约完整性：case_id 与 output_contract 字段齐全、非 null、status 合法",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "coverage",
+        "description": "逐句覆盖：原文每个句子都有 edits 记录（含 no-change）",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "traceability",
+        "description": "可溯源：original 逐字来自原文，revised 出现在润色稿",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "numbers_units",
+        "description": "数值与单位多重集一致",
+        "status": "fail",
+        "hard_violations": 2,
+        "warnings": 0
+      },
+      {
+        "name": "citations_pointers",
+        "description": "引用编号与图表/章节指向一致（中英写法等价）",
+        "status": "fail",
+        "hard_violations": 1,
+        "warnings": 0
+      },
+      {
+        "name": "formulas",
+        "description": "公式原样保留",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "hedge_strength",
+        "description": "限定强度守恒：无升级/降级/移除，变化须记入 hedge_changes",
+        "status": "fail",
+        "hard_violations": 3,
+        "warnings": 0
+      },
+      {
+        "name": "causal_direction",
+        "description": "相关不改成因果",
+        "status": "fail",
+        "hard_violations": 1,
+        "warnings": 0
+      },
+      {
+        "name": "negation",
+        "description": "否定范围不变",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "terminology",
+        "description": "术语表 variants 不再残留",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "edit_type",
+        "description": "修改类型与 reason 一致",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      },
+      {
+        "name": "source",
+        "description": "原文可用",
+        "status": "pass",
+        "hard_violations": 0,
+        "warnings": 0
+      }
+    ],
+    "hard_violations": [
+      {
+        "check": "protected_number",
+        "location": "§Abstract ¶1 s1",
+        "detail": "原句→改句的 number 多重集不一致；原多出: {'12': 1} ; 改多出: {'13': 1}"
+      },
+      {
+        "check": "protected_citation",
+        "location": "§Abstract ¶1 s1",
+        "detail": "原句→改句的 citation 多重集不一致；原多出: {'[12]': 1} ; 改多出: {'[13]': 1}"
+      },
+      {
+        "check": "hedge_upgrade",
+        "location": "§Abstract ¶1 s1",
+        "detail": "限定强度升级（原 {L3:['suggest']} → 改 {L5:['demonstrate']}）；回退该改动，或在 hedge_changes 记录并给出原文依据"
+      },
+      {
+        "check": "protected_number",
+        "location": "§Abstract ¶1 s2",
+        "detail": "原句→改句的 number 多重集不一致；原多出: {'312': 1} ; 改多出: {'320': 1}"
+      },
+      {
+        "check": "hedge_upgrade",
+        "location": "§Abstract ¶1 s4",
+        "detail": "限定强度升级（原 {L3:['is associated with', 'associated with'], L4:['shows']} → 改 {}）；回退该改动，或在 hedge_changes 记录并给出原文依据"
+      },
+      {
+        "check": "causal_drift",
+        "location": "§Abstract ¶1 s4",
+        "detail": "原文为相关表述，改句变成因果表述（相关 ≠ 因果）"
+      },
+      {
+        "check": "hedge_upgrade",
+        "location": "§Abstract ¶1 s5",
+        "detail": "限定强度升级（原 {L1:['further studies are needed'], L2:['may']} → 改 {}）；回退该改动，或在 hedge_changes 记录并给出原文依据"
+      }
+    ],
+    "warnings": [
+      "quantifier_changed @ §Abstract ¶1 s1"
+    ],
+    "coverage": {
+      "sentences_total": 13,
+      "sentences_covered": 13,
+      "edits_total": 10,
+      "changed": 5,
+      "no_change": 5,
+      "source": "case.json:text"
+    },
+    "report": "check_report.json"
+  },
+  "result_path": "/app/output/result.json"
+}

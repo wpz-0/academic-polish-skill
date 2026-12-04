@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "stdout": "[A 违规样例] build=0 check=1 命中: ['causal_drift', 'coverage_gap', 'hedge_upgrade', 'original_not_in_source', 'protected_citation', 'protected_number', 'revised_not_in_polished', 'term_inconsistent']\n[B 干净样例] build=0 check=0 警告=0 硬违规=0\n[C 中译英干净稿] build=0 check=0 警告=0 硬违规=0\n[D 中译英违规稿] build=0 check=1 命中: ['hedge_upgrade', 'protected_number', 'protected_pointer']\n[E edits-only 回填] build=0 check=0 警告=1 硬违规=0 | status=success verdict=pass\n[F edits-only 中译英回填] check=0 硬违规=0 | status=success\nSELFTEST PASS\n",
+ "stderr": ""
+}

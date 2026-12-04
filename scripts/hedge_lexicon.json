@@ -1,0 +1,50 @@
+{
+  "_comment": "中英限定词强度词表。level 1 最弱（开放/未知）→ 5 最强（断言/证明）。polish_check.py 读取本文件判定升级/降级；references/hedge-lexicon.md 是同一词表的人读版。短语按整词、不区分大小写匹配；中文按子串匹配。",
+  "levels": {
+    "5": {
+      "en": ["prove", "proves", "proved", "proven", "demonstrate", "demonstrates", "demonstrated", "establish", "establishes", "established", "confirm", "confirms", "confirmed", "definitely", "certainly", "undoubtedly", "unquestionably", "always", "never", "necessarily", "impossible", "cannot"],
+      "zh": ["证明", "证实", "确证", "必然", "总是", "恒为", "不可能", "无可置疑", "毫无疑义", "肯定是"]
+    },
+    "4": {
+      "en": ["show", "shows", "showed", "indicate", "indicates", "indicated", "reveal", "reveals", "revealed", "significantly", "will", "strongly support", "strongly supports", "strongly suggests", "consistently", "clearly", "evidence that", "evidences"],
+      "zh": ["表明", "显示", "揭示", "显著", "强烈支持", "一致地", "明显"]
+    },
+    "3": {
+      "en": ["suggest", "suggests", "suggested", "support", "supports", "supported", "is associated with", "are associated with", "associated with", "correlate", "correlates", "correlated with", "correlation", "linked to", "tend to", "tends to", "is generally", "are generally", "is thought to", "is believed", "partial", "moderate", "moderately"],
+      "zh": ["提示", "支持", "相关", "倾向于", "一般认为", "中等程度", "一定程度"]
+    },
+    "2": {
+      "en": ["may", "might", "could", "can", "appear", "appears", "seem", "seems", "plausibly", "possibly", "likely", "unlikely", "potentially", "perhaps", "probably", "under certain conditions", "in some cases", "would"],
+      "zh": ["可能", "似乎", "或许", "大概", "在某些条件下", "在某些情况下", "有望"]
+    },
+    "1": {
+      "en": ["remains unclear", "remain unclear", "warrants further study", "warrants further investigation", "preliminary", "has not been established", "have not been established", "is not yet known", "unknown", "to be determined", "further studies are needed", "further work is needed"],
+      "zh": ["尚不清楚", "有待研究", "有待进一步", "初步", "尚未确定", "尚无定论", "需要进一步", "有待验证"]
+    }
+  },
+  "causal": {
+    "en": ["cause", "causes", "caused", "causes", "lead to", "leads to", "led to", "is responsible for", "are responsible for", "result in", "results in", "resulted in", "due to", "because of", "induce", "induces", "drive", "drives", "driven by"],
+    "zh": ["导致", "引起", "造成", "归因于", "源于", "由于"]
+  },
+  "associative": {
+    "en": ["associated with", "correlate", "correlates", "correlated", "correlation", "linked to", "related to", "in relation to", "co-occur", "accompanied by"],
+    "zh": ["相关", "伴随", "关联", "倾向于"]
+  },
+  "negation": {
+    "en": ["not", "no", "never", "neither", "nor", "none", "cannot", "without", "fail to", "fails to", "failed to", "unable", "lack of", "did not", "does not", "do not", "is not", "are not", "was not", "were not"],
+    "zh": ["不", "未", "无", "非", "没有", "无法", "并非", "尚未", "莫"]
+  },
+  "quantifiers": {
+    "en": ["all", "none", "most", "some", "many", "few", "majority", "minority", "a subset of", "substantially", "approximately", "at least", "up to", "only"],
+    "zh": ["所有", "全部", "多数", "少数", "部分", "大约", "至少", "仅", "只有", "绝大部分"]
+  },
+  "colloquial": {
+    "en": ["really", "a lot", "lots of", "stuff", "things", "huge", "very", "super", "big deal", "kind of", "sort of", "awesome", "amazing", "revolutionary", "game-changing", "groundbreaking", "obviously", "of course"],
+    "zh": ["非常", "超级", "大大的", "很厉害", "东西", "大家都知道", "毋庸置疑", "极大地", "革命性", "颠覆性", "史无前例"]
+  },
+  "first_person_zh": ["我们", "我", "笔者"],
+  "type_to_level_example": {
+    "upgrade_examples": [["suggest", "demonstrate"], ["may", "will"], ["associated with", "cause"], ["possible", "confirmed"], ["相关", "导致"], ["可能", "证实"]],
+    "downgrade_examples": [["demonstrate", "suggest"], ["show", "may"], ["prove", "indicate"], ["证实", "提示"]]
+  }
+}

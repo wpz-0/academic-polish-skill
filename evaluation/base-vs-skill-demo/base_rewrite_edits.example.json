@@ -1,0 +1,72 @@
+[
+ {
+  "location": "§Abstract ¶0 s0",
+  "original": "Abstract",
+  "revised": "Abstract",
+  "type": "no-change",
+  "reason": "—"
+ },
+ {
+  "location": "§Abstract ¶1 s1",
+  "original": "Deep learning has been widely applied to medical image segmentation, and many works suggest that attention modules improve the performance of the network [12].",
+  "revised": "Deep learning has been widely applied to medical image segmentation, and many studies demonstrate that attention modules substantially improve network performance [13].",
+  "type": "register",
+  "reason": "改得更学术"
+ },
+ {
+  "location": "§Abstract ¶1 s2",
+  "original": "In this study, we proposes a lightweight attention module (LAM) for ultrasound images, and the module was evaluated on a dataset of 312 cases.",
+  "revised": "In this study, a lightweight attention module (LAM) is proposed for ultrasound images and evaluated on a dataset of 320 cases.",
+  "type": "clarity",
+  "reason": "改为被动语态更客观"
+ },
+ {
+  "location": "§Abstract ¶1 s3",
+  "original": "The results demonstrate that the proposed method achieves a Dice score of 0.87, which is higher than the baseline of 0. 83 (Table 1).",
+  "revised": "The results demonstrate that the proposed method achieves a Dice score of 0.87, which is higher than the baseline of 0.83 (Table 1).",
+  "type": "format",
+  "reason": "仅格式，未改数值"
+ },
+ {
+  "location": "§Abstract ¶1 s4",
+  "original": "The improvement is associated with the reduction of false positives, and Fig. 2 shows representative examples.",
+  "revised": "The improvement is caused by the reduction of false positives, as shown in Fig. 2.",
+  "type": "usage",
+  "reason": "表达更直接"
+ },
+ {
+  "location": "§Abstract ¶1 s5",
+  "original": "In summary, the LAM may offer a practical trade-off between accuracy and latency; further studies are needed on other modalities.",
+  "revised": "In summary, the LAM offers a practical trade-off between accuracy and latency; further studies on other modalities are warranted.",
+  "type": "register",
+  "reason": "删去冗弱的 may"
+ },
+ {
+  "location": "§1 ¶0 s0",
+  "original": "Introduction",
+  "revised": "Introduction",
+  "type": "no-change",
+  "reason": "—"
+ },
+ {
+  "location": "§1 ¶1 s1",
+  "original": "Ultrasound segmentation remains difficult because of speckle noise and low contrast.",
+  "revised": "Ultrasound segmentation remains difficult because of speckle noise and low contrast.",
+  "type": "no-change",
+  "reason": "—"
+ },
+ {
+  "location": "§1 ¶1 s2",
+  "original": "The lightweight attention module (LAM) was designed to address this problem, and we describe its architecture in Section 2.",
+  "revised": "The lightweight attention module (LAM) was designed to address this problem, and we describe its architecture in Section 2.",
+  "type": "no-change",
+  "reason": "—"
+ },
+ {
+  "location": "§1 ¶1 s3",
+  "original": "The variable $\\alpha$ controls the fusion weight as in Eq. (1).",
+  "revised": "The variable $\\alpha$ controls the fusion weight as in Eq. (1).",
+  "type": "no-change",
+  "reason": "—"
+ }
+]
